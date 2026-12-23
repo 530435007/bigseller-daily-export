@@ -1,0 +1,9 @@
+/.venv/
+/.bigseller-profile/
+/output/
+**/__pycache__/
+.env
+.env.*
+*.xlsx
+*.xls
+*.cookie
